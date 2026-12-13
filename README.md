@@ -1,30 +1,26 @@
-# Hi there, I'm Bhavesh Chaudhari! 👋
+# Hi, I'm Bhavesh Chaudhari 👋
 
-## 💼 Software Engineer | Full-Stack Developer | Problem Solver
+### Software Engineer | Full Stack Developer | Java | Spring Boot | React | TypeScript
 
-I'm passionate about building scalable web applications and working with modern technologies. With expertise in both frontend and backend development, I love creating seamless user experiences backed by robust server-side architecture.
+I'm a Software Engineer with **2+ years of experience** building web applications, REST APIs, and backend services. I enjoy solving complex problems, designing reliable systems, and building user-friendly applications.
 
----
-
-## 🚀 About Me
-
-- 💼 **Junior Software Engineer**
-- 🎓 **BE in Computer Engineering**
-- 🛠️ Specialized in **Full-Stack Development, Database Design & API Architecture**
-- 🌱 Currently enhancing my **System Design & Problem-Solving Skills**
-- 🚀 Passionate about **Big Data & Scalable Distributed Systems**
-- 🏆 **Chess Enthusiast** | City-level Chess Champion 🏅 | Cricket Lover 🏏
-- 💡 Active learner exploring **Cloud Technologies & DevOps**
+- 💼 Software Engineer at **Angular Minds, Pune**
+- 🎓 B.E. in Computer Engineering
+- 💻 Interested in Full Stack Development and Backend Engineering
+- 🌱 Currently strengthening my knowledge of **Java, Spring Boot, System Design, and Distributed Systems**
+- 🔐 Interested in API security, database design, and scalable architectures
+- ♟️ Chess enthusiast and city-level chess champion
+- 🏏 Cricket lover
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
+### Programming Languages
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### Frontend Development
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -34,64 +30,97 @@ I'm passionate about building scalable web applications and working with modern 
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 ### Backend Development
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
 
 ### Databases
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 
 ### Tools & Platforms
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![Git](https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
 
 ---
 
-## 📌 Featured Projects
+## 💼 Professional Experience
 
-### 🌐 [SocialLink](https://github.com/yourusername/sociallink)
-A feature-rich social media platform enabling users to connect, share, and interact
-- **Tech Stack:** React.js, Spring Boot, MySQL
-- **Features:** User authentication, real-time posts, comments & likes, profile management
+### Software Engineer | Angular Minds
+**September 2024 – Present**
 
-### 🐠 [Marine Animal Detection](https://github.com/yourusername/marine-detection)
-AI-powered marine animal detection system using computer vision
-- **Tech Stack:** Python, YOLOv8, Custom Dataset
-- **Features:** Real-time object detection, species classification, model training pipeline
+- Developing backend services and REST APIs using Java and Spring Boot.
+- Working on insurance policy issuance workflows and pricing logic.
+- Contributing to a multi-tenant analytics platform supporting PostgreSQL, MySQL, and AWS Athena.
+- Implementing secure credential management using AES-256-GCM.
+- Working with React and TypeScript to build interactive application interfaces.
 
-### 🛒 [E-Commerce Platform](https://github.com/yourusername/ecommerce)
-Full-stack e-commerce solution with modern shopping experience
-- **Tech Stack:** Angular, Node.js, Express.js, MongoDB
-- **Features:** Product catalog, cart management, payment integration, order tracking
+### Frontend Developer Intern | Yogleads
+**December 2023 – January 2024**
 
----
-
-## 📊 GitHub Stats
-
-![Bhavesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=radical)
+- Developed responsive dashboard interfaces using React.
+- Integrated frontend applications with backend APIs.
+- Fixed UI issues and improved application functionality.
 
 ---
 
-## 📫 Let's Connect!
+## 🚀 Featured Work
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhavesh-chaudhari-31b899221)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yourusername)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](#)
+### QueryDash – Analytics & Report Builder
+A Metabase-style analytics platform that enables users to connect data sources, visually build queries, generate reports, and organize dashboards.
 
-📧 **Email:** your.email@example.com
+**Technologies:** React, TypeScript, Node.js, Express, Sequelize, PostgreSQL, MySQL, AWS Athena.
 
----
+### Insurance Application
+An insurance platform supporting policy creation, premium calculations, document management, PDF generation, and eSign workflows.
 
-### 💭 Quote I Live By
-> _"Code, Learn, Build, and Improve!"_
-
-⭐️ From [Bhavesh Chaudhari](https://github.com/yourusername)
+**Technologies:** Java, Spring Boot, React, REST APIs.
 
 ---
 
-![Profile Views](https://komarev.com/ghpvc/?username=yourusername&color=brightgreen)
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=bhaveshLC&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="Bhavesh's GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhaveshLC&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used programming languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=bhaveshLC&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+I'm open to connecting with developers, discussing interesting engineering challenges, and exploring Full Stack Developer opportunities.
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/bhavesh-chaudhari-31b899221/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/bhaveshLC">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://bhaveshlc.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="mailto:bhavesh.chaudhari138@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Code. Learn. Build. Improve. Repeat."</i>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
